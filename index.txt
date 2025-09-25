@@ -1,0 +1,22 @@
+1. canvas nima
+2. canvas xususiyatlari
+3. getImageData nima
+4. let ctx = canvas.getContext("2d"),
+    isDrawing = false,
+    brushWidth = 5,
+    selectedTool = "brush",
+    prevMouseX, 
+    prevMouseY,
+    snapshot; mana shu kod izohi
+5.  ctx.fillRect(e.offsetX, e.offsetY, prevMouseX - e.offsetX, prevMouseY - e.offsetY):
+    ctx.strokeRect(e.offsetX, e.offsetY, prevMouseX - e.offsetX, prevMouseY - e.offsetY) -> shuni izohi
+6. beginPath - nima
+7.  const radius = Math.sqrt(Math.pow(prevMouseX - e.offsetX, 2)) + Math.pow(prevMouseY - e.offsetY, 2) mana shu kod nima vazifani bajaradi
+8. arc nima
+9. stroke
+10. moveTo nima
+11.lineTo nima
+12.closePath nima
+13. fill nima
+14. putImageData nima
+15. getPropertyValue nima computeddagi
